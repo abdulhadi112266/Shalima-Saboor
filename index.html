@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071c17">
+<meta name="description" content="A royal invitation to celebrate the Shalima of Abdul Saboor and Ayesha Salah-ud-Din on 2 January 2027.">
+<title>Shalima · Abdul Saboor & Ayesha Salah-ud-Din</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap');
+:root{--green:#071c17;--green2:#0d3027;--gold:#d8b66d;--gold2:#f1dfae;--cream:#f7f0df;--muted:#c9bea3}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;width:100%;overflow-x:hidden}
+body{margin:0;width:100%;min-width:0;background:var(--green);color:var(--cream);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+button,a{font:inherit}
+button{cursor:pointer}
+.grain{position:fixed;inset:0;pointer-events:none;opacity:.09;z-index:4;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.24'/%3E%3C/svg%3E")}
+#intro{position:fixed;inset:0;z-index:10;display:grid;place-items:center;padding:24px;background:radial-gradient(ellipse at 50% 38%,#174638 0,#0b271f 48%,#04110e 100%);transition:opacity 1s ease,visibility 1s}
+#intro.gone{opacity:0;visibility:hidden}
+.intro-card{width:min(560px,100%);min-height:620px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:48px 28px;position:relative;border:1px solid rgba(216,182,109,.7);outline:1px solid rgba(216,182,109,.25);outline-offset:8px;background:linear-gradient(150deg,rgba(255,255,255,.035),transparent 40%),rgba(3,18,14,.38);box-shadow:0 25px 100px #0008}
+.intro-card:before,.intro-card:after{content:"";position:absolute;width:95px;height:95px;border-color:var(--gold);opacity:.8}
+.intro-card:before{top:14px;left:14px;border-top:1px solid;border-left:1px solid}
+.intro-card:after{bottom:14px;right:14px;border-bottom:1px solid;border-right:1px solid}
+.mini{font-size:10px;letter-spacing:.38em;text-transform:uppercase;color:var(--gold2)}
+.seal{width:92px;height:92px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;margin:32px 0 24px;color:var(--gold2);font-family:'Cormorant Garamond',serif;font-size:28px;position:relative}
+.seal:before{content:"";position:absolute;inset:7px;border:1px solid #d8b66d77;border-radius:50%}
+.intro-title{font:500 clamp(40px,9vw,65px)/.95 'Cormorant Garamond',serif;letter-spacing:.04em;margin:0;color:var(--gold2)}
+.intro-sub{font:italic 22px 'Cormorant Garamond',serif;color:var(--muted);margin:18px 0 34px}
+.gold-btn{border:1px solid var(--gold);background:linear-gradient(110deg,#b58d45,#ead39a,#b58d45);color:#10241d;padding:15px 26px;letter-spacing:.18em;text-transform:uppercase;font-size:10px;font-weight:600;transition:transform .25s,box-shadow .25s}
+.gold-btn:hover{transform:translateY(-3px);box-shadow:0 8px 28px #d8b66d35}
+.small-note{color:#b7aa8c;font-size:10px;letter-spacing:.12em;margin-top:18px}
+main{opacity:0;transition:opacity 1.2s ease}
+main.visible{opacity:1}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:90px 22px 70px;position:relative;isolation:isolate;background:radial-gradient(ellipse at 50% 45%,#174638 0,#0b281f 42%,#061711 78%)}
+.hero:before{content:"";position:absolute;inset:22px;border:1px solid #d8b66d55;pointer-events:none}
+.hero:after{content:"";position:absolute;inset:32px;border:1px solid #d8b66d22;pointer-events:none}
+.arch{position:absolute;top:7%;left:50%;transform:translateX(-50%);width:min(82vw,520px);height:75%;border:1px solid #d8b66d45;border-bottom:0;border-radius:48% 48% 0 0;z-index:-1}
+.arch:before{content:"";position:absolute;inset:13px;border:1px solid #d8b66d25;border-bottom:0;border-radius:48% 48% 0 0}
+.hero-content{max-width:800px;animation:rise 1.4s both}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.kicker{color:var(--gold);font-size:10px;letter-spacing:.42em;text-transform:uppercase}
+.hero h1{font:500 clamp(48px,11vw,100px)/.88 'Cormorant Garamond',serif;color:var(--gold2);margin:28px 0 12px}
+.amp{font:italic 28px 'Cormorant Garamond',serif;color:var(--gold);margin:12px}
+.hero .subline{font:italic clamp(19px,4vw,27px) 'Cormorant Garamond',serif;color:#e8dcc0}
+.rule{width:90px;height:1px;background:var(--gold);margin:30px auto}
+.hostline{font:11px/2 'DM Sans',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.hostline strong{display:block;color:var(--gold2);font-weight:500;letter-spacing:.2em}
+.scroll-hint{position:absolute;bottom:32px;font-size:9px;letter-spacing:.3em;text-transform:uppercase;color:#c8b98e}
+.scroll-hint:after{content:"";display:block;width:1px;height:30px;background:var(--gold);margin:12px auto 0}
+section{padding:100px 22px;position:relative}
+.section-inner{max-width:900px;margin:auto;text-align:center}
+.eyebrow{font-size:9px;letter-spacing:.38em;text-transform:uppercase;color:var(--gold)}
+h2{font:500 clamp(38px,7vw,62px)/1 'Cormorant Garamond',serif;color:var(--gold2);margin:18px 0}
+.copy{font:italic 21px/1.55 'Cormorant Garamond',serif;color:#e2d7bd;max-width:620px;margin:20px auto}
+.details{background:linear-gradient(180deg,#0b2a21,#071c17)}
+.event-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:44px auto 0;max-width:720px}
+.event{padding:30px 18px;border:1px solid #d8b66d66;background:linear-gradient(145deg,#ffffff08,#00000008);min-height:160px;display:flex;flex-direction:column;justify-content:center}
+.event .time{font:500 clamp(32px,6vw,48px) 'Cormorant Garamond',serif;color:var(--gold2);margin:8px}
+.event .event-name{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.date{font:500 clamp(27px,6vw,43px) 'Cormorant Garamond',serif;color:var(--gold2);margin:30px 0 0}
+.venue{background:#061711}
+.venue-name{font:500 clamp(34px,7vw,58px) 'Cormorant Garamond',serif;color:var(--gold2);margin:22px 0 8px}
+.venue-address{color:var(--muted);font-size:13px;letter-spacing:.08em;line-height:1.8}
+.location-card{margin:44px auto 0;max-width:430px;padding:24px;border:1px solid #d8b66d70;background:#0b241c}
+.qr-wrap{background:#fff;padding:12px;width:min(270px,100%);margin:0 auto 22px;box-shadow:0 10px 35px #0006}
+.qr-wrap img{display:block;width:100%;height:auto}
+.location-link{display:inline-block;color:var(--gold2);font-size:11px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid var(--gold);padding:0 0 8px}
+.location-link:hover{color:white}
+.qr-caption{font:italic 18px 'Cormorant Garamond',serif;color:#d7c9a7;margin:0 0 18px}
+.footer{padding:80px 20px 90px;text-align:center;background:radial-gradient(ellipse at 50% 0,#174638,#061711 65%)}
+.footer .closing{font:italic clamp(26px,5vw,42px) 'Cormorant Garamond',serif;color:var(--gold2);max-width:650px;margin:24px auto}
+.footer .names{font-size:10px;letter-spacing:.25em;color:var(--gold);text-transform:uppercase;margin-top:30px}
+.music{position:fixed;right:18px;bottom:18px;z-index:6;border:1px solid #d8b66d88;background:#09231c;color:var(--gold2);border-radius:50px;padding:11px 15px;font-size:9px;letter-spacing:.12em;text-transform:uppercase;box-shadow:0 5px 25px #0006}
+.music span{display:inline-block;width:6px;height:6px;background:var(--gold);border-radius:50%;margin-right:8px}
+@media(max-width:560px){
+      .intro-card{min-height:min(560px,calc(100svh - 52px));padding:34px 20px}
+      .event-grid{grid-template-columns:1fr;gap:10px}
+      .event{min-height:118px;padding:22px 14px}
+      section{padding:clamp(58px,10svh,78px) 18px}
+      .hero{min-height:100svh;padding:76px 22px 82px}
+      .hero:before{inset:10px}.hero:after{inset:17px}
+      .hero h1{font-size:clamp(43px,12vw,66px);overflow-wrap:anywhere}
+      .hostline{font-size:10px;letter-spacing:.11em}
+      .venue-address{font-size:12px}
+      .location-card{padding:18px 14px;margin-top:30px}
+      .qr-wrap{width:min(230px,78vw)}
+      .music{right:12px;bottom:12px;padding:12px 14px;min-height:42px}
+      .gold-btn{min-height:48px;padding:15px 20px}
+    }
+    @media(max-height:700px) and (max-width:560px){
+      .intro-card{min-height:0;padding:30px 18px}
+      .seal{margin:20px 0 16px}
+      .intro-sub{margin:12px 0 22px}
+      .hero{padding-top:68px;padding-bottom:70px}
+    }
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="grain"></div>
+<div id="intro">
+  <div class="intro-card">
+    <div class="mini">A royal celebration</div>
+    <div class="seal">S <span style="font-size:14px;color:var(--gold)">✦</span> A</div>
+    <h1 class="intro-title">A Celebration<br>of Togetherness</h1>
+    <p class="intro-sub">An invitation from the family</p>
+    <button class="gold-btn" id="openInvite">Open your invitation</button>
+    <div class="small-note">PLEASE JOIN US FOR A JOYOUS OCCASION</div>
+  </div>
+</div>
+
+<main id="main">
+  <header class="hero">
+    <div class="arch"></div>
+    <div class="hero-content">
+      <div class="kicker">In the name of Allah, the Most Gracious, the Most Merciful</div>
+      <div class="rule"></div>
+      <div class="hostline">Moazzam Jawad <span style="color:var(--gold)"> & </span> Farida Moazzam<br>request the pleasure of your company<br>at the Shalima of their beloved son</div>
+      <h1>ABDUL SABOOR</h1>
+      <div class="amp">&</div>
+      <div class="subline">AYESHA SALAH-UD-DIN</div>
+      <div class="rule"></div>
+      <div class="kicker">Saturday · 2 January 2027</div>
+    </div>
+    <div class="scroll-hint">Scroll to discover</div>
+  </header>
+
+  <section class="details">
+    <div class="section-inner">
+      <div class="eyebrow">With the blessings of our families</div>
+      <h2>We would be honoured<br>by your presence</h2>
+      <p class="copy">Please join us as we celebrate a beautiful new beginning and share in the joy of this special day.</p>
+      <div class="date">Saturday, 2 January 2027</div>
+      <div class="event-grid">
+        <article class="event">
+          <div class="event-name">Sehra Bandi</div>
+          <div class="time">4:30 PM</div>
+        </article>
+        <article class="event">
+          <div class="event-name">Baraat Departure</div>
+          <div class="time">6:00 PM</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="venue">
+    <div class="section-inner">
+      <div class="eyebrow">The celebration awaits</div>
+      <h2>A place to gather</h2>
+      <div class="venue-name">Nawab’s Marquee</div>
+      <div class="venue-address">Thokar Niaz Baig<br>Lahore, Pakistan</div>
+      <div class="location-card">
+        <div class="eyebrow" style="margin-bottom:18px">Find your way to us</div>
+        <div class="qr-wrap"><img src="assets/location-qr.jpg" alt="QR code for the wedding venue location"></div>
+        <p class="qr-caption">Tap here to get the venue location</p>
+        <a class="location-link" href="https://maps.app.goo.gl/MPm5bi3ZDPj7a2G38?g_st=ic" target="_blank" rel="noopener">Open location in Google Maps ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="eyebrow">With love and warm regards</div>
+    <p class="closing">Your presence will make our celebration even more memorable.</p>
+    <div class="rule"></div>
+    <div class="names">Moazzam Jawad &nbsp; · &nbsp; Farida Moazzam</div>
+    <div class="small-note">ABDUL SABOOR & AYESHA SALAH-UD-DIN · SHALIMA 2027</div>
+  </footer>
+</main>
+
+<button class="music" id="musicBtn" aria-label="Toggle original instrumental ambience" style="display:none"><span></span>Enable music</button>
+<script>
+const intro=document.getElementById('intro'), main=document.getElementById('main'), openBtn=document.getElementById('openInvite'), musicBtn=document.getElementById('musicBtn');
+openBtn.addEventListener('click',()=>{intro.classList.add('gone');main.classList.add('visible');musicBtn.style.display='block';window.scrollTo({top:0,behavior:'smooth'});});
+/* Original, synthesized ambient tones — no external song or copyrighted recording. */
+let audioCtx=null, master=null, playing=false, timer=null;
+function note(freq,start,duration,volume){
+  const osc=audioCtx.createOscillator(), gain=audioCtx.createGain();
+  osc.type='sine';osc.frequency.setValueAtTime(freq,start);
+  gain.gain.setValueAtTime(0,start);gain.gain.linearRampToValueAtTime(volume,start+.8);
+  gain.gain.setTargetAtTime(.0001,start+duration,duration/3);
+  osc.connect(gain);gain.connect(master);osc.start(start);osc.stop(start+duration+2);
+}
+function chord(){
+  if(!playing)return;
+  const now=audioCtx.currentTime;
+  [[196,.018],[246.94,.012],[293.66,.012],[392,.009]].forEach(([f,v],i)=>note(f,now+i*.12,5.5,v));
+  note(587.33,now+1.3,3,.006);
+  timer=setTimeout(chord,5200);
+}
+musicBtn.addEventListener('click',async()=>{
+  if(!audioCtx){audioCtx=new (window.AudioContext||window.webkitAudioContext)();master=audioCtx.createGain();master.gain.value=.32;master.connect(audioCtx.destination);}
+  await audioCtx.resume();
+  if(!playing){playing=true;musicBtn.innerHTML='<span></span>Music on';chord();}
+  else{playing=false;clearTimeout(timer);master.gain.setTargetAtTime(0,audioCtx.currentTime,.25);setTimeout(()=>{if(!playing)master.gain.value=.32},900);musicBtn.innerHTML='<span></span>Enable music';}
+});
+</script>
+</body>
+</html>
